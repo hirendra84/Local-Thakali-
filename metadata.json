@@ -1,0 +1,6 @@
+{
+  "name": "Local Thakali",
+  "description": "Heritage Cuisine of Thak-Khola, Kathmandu",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
